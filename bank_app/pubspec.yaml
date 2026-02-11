@@ -1,0 +1,41 @@
+name: bank_app
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+# Dependencies specify other packages that your package needs in order to work.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # این بخش باید دقیقاً ۲ فاصله از لبه داشته باشد
+  cupertino_icons: ^1.0.8
+
+  # پکیج‌های اضافه شده برای خروجی PDF و فیلترهای تاریخچه
+  pdf: ^3.10.8
+  printing: ^5.11.0
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # نسخه لینت سازگار با SDK شما
+  flutter_lints: ^2.0.0
+
+# بخش تنظیمات فلاتر
+flutter:
+  uses-material-design: true
+
+  # بخش کامنت‌های فونت و است‌ها (بدون تغییر)
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
